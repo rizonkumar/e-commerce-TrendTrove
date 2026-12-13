@@ -4,7 +4,7 @@ export const products = [
     name: "Women Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 100,
+    price: 999,
     image: ["p_img1.png"],
     category: "Women",
     subCategory: "Topwear",
@@ -17,7 +17,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 200,
+    price: 1999,
     image: ["p_img2_1.png", "p_img2_2.png", "p_img2_3.png", "p_img2_4.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -30,7 +30,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 220,
+    price: 2199,
     image: ["p_img3.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -43,7 +43,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 110,
+    price: 1099,
     image: ["p_img4.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -56,7 +56,7 @@ export const products = [
     name: "Women Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 130,
+    price: 1299,
     image: ["p_img5.png"],
     category: "Women",
     subCategory: "Topwear",
@@ -69,7 +69,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 140,
+    price: 1399,
     image: ["p_img6.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -82,7 +82,7 @@ export const products = [
     name: "Men Tapered Fit Flat-Front Trousers",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 190,
+    price: 1899,
     image: ["p_img7.png"],
     category: "Men",
     subCategory: "Bottomwear",
@@ -95,7 +95,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 140,
+    price: 1399,
     image: ["p_img8.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -108,7 +108,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 100,
+    price: 999,
     image: ["p_img9.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -121,7 +121,7 @@ export const products = [
     name: "Men Tapered Fit Flat-Front Trousers",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 110,
+    price: 1099,
     image: ["p_img10.png"],
     category: "Men",
     subCategory: "Bottomwear",
@@ -134,7 +134,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 120,
+    price: 1199,
     image: ["p_img11.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -147,7 +147,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 150,
+    price: 1499,
     image: ["p_img12.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -160,7 +160,7 @@ export const products = [
     name: "Women Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 130,
+    price: 1299,
     image: ["p_img13.png"],
     category: "Women",
     subCategory: "Topwear",
@@ -173,7 +173,7 @@ export const products = [
     name: "Boy Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 160,
+    price: 1599,
     image: ["p_img14.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -186,7 +186,7 @@ export const products = [
     name: "Men Tapered Fit Flat-Front Trousers",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 140,
+    price: 1399,
     image: ["p_img15.png"],
     category: "Men",
     subCategory: "Bottomwear",
@@ -199,7 +199,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 170,
+    price: 1699,
     image: ["p_img16.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -212,7 +212,7 @@ export const products = [
     name: "Men Tapered Fit Flat-Front Trousers",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 150,
+    price: 1499,
     image: ["p_img17.png"],
     category: "Men",
     subCategory: "Bottomwear",
@@ -225,7 +225,7 @@ export const products = [
     name: "Boy Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 180,
+    price: 1799,
     image: ["p_img18.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -238,7 +238,7 @@ export const products = [
     name: "Boy Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 160,
+    price: 1599,
     image: ["p_img19.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -251,7 +251,7 @@ export const products = [
     name: "Women Palazzo Pants with Waist Belt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 190,
+    price: 1899,
     image: ["p_img20.png"],
     category: "Women",
     subCategory: "Bottomwear",
@@ -264,7 +264,7 @@ export const products = [
     name: "Women Zip-Front Relaxed Fit Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 170,
+    price: 1699,
     image: ["p_img21.png"],
     category: "Women",
     subCategory: "Winterwear",
@@ -277,7 +277,7 @@ export const products = [
     name: "Women Palazzo Pants with Waist Belt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 200,
+    price: 1999,
     image: ["p_img22.png"],
     category: "Women",
     subCategory: "Bottomwear",
@@ -290,7 +290,7 @@ export const products = [
     name: "Boy Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 180,
+    price: 1799,
     image: ["p_img23.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -303,7 +303,7 @@ export const products = [
     name: "Boy Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 210,
+    price: 2099,
     image: ["p_img24.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -316,7 +316,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 190,
+    price: 1899,
     image: ["p_img25.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -329,7 +329,7 @@ export const products = [
     name: "Women Zip-Front Relaxed Fit Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 220,
+    price: 2199,
     image: ["p_img26.png"],
     category: "Women",
     subCategory: "Winterwear",
@@ -342,7 +342,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 200,
+    price: 1999,
     image: ["p_img27.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -355,7 +355,7 @@ export const products = [
     name: "Men Slim Fit Relaxed Denim Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 230,
+    price: 2299,
     image: ["p_img28.png"],
     category: "Men",
     subCategory: "Winterwear",
@@ -368,7 +368,7 @@ export const products = [
     name: "Women Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 210,
+    price: 2099,
     image: ["p_img29.png"],
     category: "Women",
     subCategory: "Topwear",
@@ -381,7 +381,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 240,
+    price: 2399,
     image: ["p_img30.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -394,7 +394,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 220,
+    price: 2199,
     image: ["p_img31.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -407,7 +407,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 250,
+    price: 2499,
     image: ["p_img32.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -420,7 +420,7 @@ export const products = [
     name: "Girls Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 230,
+    price: 2299,
     image: ["p_img33.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -433,7 +433,7 @@ export const products = [
     name: "Women Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 260,
+    price: 2599,
     image: ["p_img34.png"],
     category: "Women",
     subCategory: "Topwear",
@@ -446,7 +446,7 @@ export const products = [
     name: "Women Zip-Front Relaxed Fit Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 240,
+    price: 2399,
     image: ["p_img35.png"],
     category: "Women",
     subCategory: "Winterwear",
@@ -459,7 +459,7 @@ export const products = [
     name: "Women Zip-Front Relaxed Fit Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 270,
+    price: 2699,
     image: ["p_img36.png"],
     category: "Women",
     subCategory: "Winterwear",
@@ -472,7 +472,7 @@ export const products = [
     name: "Women Round Neck Cotton Top",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 250,
+    price: 2499,
     image: ["p_img37.png"],
     category: "Women",
     subCategory: "Topwear",
@@ -485,7 +485,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 280,
+    price: 2799,
     image: ["p_img38.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -498,7 +498,7 @@ export const products = [
     name: "Men Printed Plain Cotton Shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 260,
+    price: 2599,
     image: ["p_img39.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -511,7 +511,7 @@ export const products = [
     name: "Men Slim Fit Relaxed Denim Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 290,
+    price: 2899,
     image: ["p_img40.png"],
     category: "Men",
     subCategory: "Winterwear",
@@ -524,7 +524,7 @@ export const products = [
     name: "Men Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 270,
+    price: 2699,
     image: ["p_img41.png"],
     category: "Men",
     subCategory: "Topwear",
@@ -537,7 +537,7 @@ export const products = [
     name: "Boy Round Neck Pure Cotton T-shirt",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 300,
+    price: 2999,
     image: ["p_img42.png"],
     category: "Kids",
     subCategory: "Topwear",
@@ -550,7 +550,7 @@ export const products = [
     name: "Kid Tapered Slim Fit Trouser",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 280,
+    price: 2799,
     image: ["p_img43.png"],
     category: "Kids",
     subCategory: "Bottomwear",
@@ -563,7 +563,7 @@ export const products = [
     name: "Women Zip-Front Relaxed Fit Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 310,
+    price: 3099,
     image: ["p_img44.png"],
     category: "Women",
     subCategory: "Winterwear",
@@ -576,7 +576,7 @@ export const products = [
     name: "Men Slim Fit Relaxed Denim Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 290,
+    price: 2899,
     image: ["p_img45.png"],
     category: "Men",
     subCategory: "Winterwear",
@@ -589,7 +589,7 @@ export const products = [
     name: "Men Slim Fit Relaxed Denim Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 320,
+    price: 3199,
     image: ["p_img46.png"],
     category: "Men",
     subCategory: "Winterwear",
@@ -602,7 +602,7 @@ export const products = [
     name: "Kid Tapered Slim Fit Trouser",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 300,
+    price: 2999,
     image: ["p_img47.png"],
     category: "Kids",
     subCategory: "Bottomwear",
@@ -615,7 +615,7 @@ export const products = [
     name: "Men Slim Fit Relaxed Denim Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 330,
+    price: 3299,
     image: ["p_img48.png"],
     category: "Men",
     subCategory: "Winterwear",
@@ -628,7 +628,7 @@ export const products = [
     name: "Kid Tapered Slim Fit Trouser",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 310,
+    price: 3099,
     image: ["p_img49.png"],
     category: "Kids",
     subCategory: "Bottomwear",
@@ -641,7 +641,7 @@ export const products = [
     name: "Kid Tapered Slim Fit Trouser",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 340,
+    price: 3399,
     image: ["p_img50.png"],
     category: "Kids",
     subCategory: "Bottomwear",
@@ -654,7 +654,7 @@ export const products = [
     name: "Women Zip-Front Relaxed Fit Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 320,
+    price: 3199,
     image: ["p_img51.png"],
     category: "Women",
     subCategory: "Winterwear",
@@ -667,7 +667,7 @@ export const products = [
     name: "Men Slim Fit Relaxed Denim Jacket",
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
-    price: 350,
+    price: 3499,
     image: ["p_img52.png"],
     category: "Men",
     subCategory: "Winterwear",

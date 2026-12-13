@@ -1,3 +1,14 @@
 node_modules
+dist
 
+# Secrets
 *.env
+.env
+.env.*
+!.env.example
+
+# Local tooling output
+.playwright-mcp
+.DS_Store
+coverage
+*.tsbuildinfo
