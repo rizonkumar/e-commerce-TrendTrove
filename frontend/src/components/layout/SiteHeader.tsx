@@ -12,6 +12,7 @@ import { formatPrice } from "@/lib/format";
 import { FREE_SHIPPING_THRESHOLD } from "@/lib/shipping";
 import { Icon } from "../ui/Icon";
 import { IconButton } from "../ui/IconButton";
+import { Tooltip } from "../ui/Tooltip";
 import { AccountMenu } from "./AccountMenu";
 import { SHOP_LINKS } from "./nav";
 import { ShopLink } from "./ShopLink";
@@ -86,15 +87,16 @@ export const SiteHeader = () => {
             <Link
               to="/wishlist"
               aria-label={saved ? `Wishlist (${saved})` : "Wishlist"}
-              title="Wishlist"
-              className="hidden size-10 items-center justify-center rounded-xs hover:bg-surface-2 sm:inline-flex"
+              className="group/tip relative hidden size-10 items-center justify-center rounded-xs hover:bg-surface-2 sm:inline-flex"
             >
               <Icon icon={FavouriteIcon} />
+              <Tooltip label="Wishlist" />
             </Link>
             <IconButton
               icon={ShoppingBag01Icon}
               label="Bag"
               badge={count}
+              tooltipAlign="end"
               className="sm:-mr-2"
               onClick={() => open("cart")}
             />

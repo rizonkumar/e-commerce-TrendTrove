@@ -3,13 +3,23 @@ import { cn } from "@/lib/cn";
 
 interface ChipProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   selected: boolean;
+  /** "radio" when the chip is one choice of several inside a role="radiogroup". */
+  kind?: "toggle" | "radio";
 }
 
 /** A toggle used for filters and sizes. Selection is shown by fill, never colour alone. */
-export const Chip = ({ selected, className, type = "button", ...props }: ChipProps) => (
+export const Chip = ({
+  selected,
+  kind = "toggle",
+  className,
+  type = "button",
+  ...props
+}: ChipProps) => (
   <button
     type={type}
-    aria-pressed={selected}
+    {...(kind === "radio"
+      ? { role: "radio", "aria-checked": selected }
+      : { "aria-pressed": selected })}
     className={cn(
       "inline-flex h-10 min-w-11 items-center justify-center gap-2 rounded-xs border px-3.5 font-mono text-xs tracking-wide uppercase transition-colors duration-150",
       selected

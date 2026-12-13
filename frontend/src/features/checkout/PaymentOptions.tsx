@@ -62,8 +62,15 @@ export const PaymentOptions = ({ value, onChange, payments }: PaymentOptionsProp
             checked={selected}
             disabled={!enabled}
             onChange={() => onChange(option.method)}
-            className="size-4 accent-[var(--ink)]"
+            className="peer sr-only"
           />
+          {/* Square indicator in the house style; the red mark shows the choice. */}
+          <span
+            aria-hidden
+            className="grid size-5 shrink-0 place-items-center rounded-xs border border-ink/60 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"
+          >
+            {selected && <span className="mark" />}
+          </span>
           <Icon icon={option.icon} />
           <span className="flex-1">
             <span className="block text-sm font-medium">{option.title}</span>

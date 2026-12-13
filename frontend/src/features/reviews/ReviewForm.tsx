@@ -4,6 +4,7 @@ import { Controller, useForm } from "react-hook-form";
 import { toast } from "sonner";
 import { z } from "zod";
 import { Button } from "@/components/ui/Button";
+import { Chip } from "@/components/ui/Chip";
 import { InputField, TextareaField } from "@/components/ui/Field";
 import { Icon } from "@/components/ui/Icon";
 import { getErrorMessage } from "@/lib/api";
@@ -124,18 +125,27 @@ export const ReviewForm = ({ productId, sizes, existing, onDone }: ReviewFormPro
         error={errors.body?.message}
         {...register("body")}
       />
-      <label className="flex flex-col gap-1.5 text-sm font-medium">
-        Size you bought (optional)
-        <select
-          {...register("size")}
-          className="h-11 w-40 rounded-xs border border-rule bg-paper px-3 font-normal hover:border-muted focus-visible:border-ink"
-        >
-          <option value="">Not sure</option>
-          {sizes.map((size) => (
-            <option key={size}>{size}</option>
-          ))}
-        </select>
-      </label>
+      <Controller
+        control={control}
+        name="size"
+        render={({ field }) => (
+          <fieldset className="space-y-2">
+            <legend className="text-sm font-medium">Size you bought (optional)</legend>
+            <div role="radiogroup" aria-label="Size you bought" className="flex flex-wrap gap-2">
+              {["", ...sizes].map((size) => (
+                <Chip
+                  key={size || "unsure"}
+                  kind="radio"
+                  selected={(field.value ?? "") === size}
+                  onClick={() => field.onChange(size)}
+                >
+                  {size || "Not sure"}
+                </Chip>
+              ))}
+            </div>
+          </fieldset>
+        )}
+      />
       <div className="flex gap-3">
         <Button type="submit" loading={save.isPending}>
           {existing ? "Update review" : "Post review"}

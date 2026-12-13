@@ -6,6 +6,7 @@ import { endSession } from "@/features/auth/session";
 import { useAuthStore } from "@/features/auth/store";
 import { Icon } from "../ui/Icon";
 import { IconButton } from "../ui/IconButton";
+import { Tooltip } from "../ui/Tooltip";
 import { useDismiss } from "@/lib/use-dismiss";
 
 const itemClass =
@@ -24,10 +25,10 @@ export const AccountMenu = () => {
       <Link
         to={`/login?next=${encodeURIComponent(location.pathname + location.search)}`}
         aria-label="Sign in"
-        title="Sign in"
-        className="inline-flex size-10 items-center justify-center rounded-xs hover:bg-surface-2"
+        className="group/tip relative inline-flex size-10 items-center justify-center rounded-xs hover:bg-surface-2"
       >
         <Icon icon={UserIcon} />
+        <Tooltip label="Sign in" />
       </Link>
     );
   }

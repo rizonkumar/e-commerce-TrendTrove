@@ -16,6 +16,10 @@ export const SORTS = {
   rating: "Top rated",
 } as const;
 export type Sort = keyof typeof SORTS;
+export const SORT_OPTIONS = (Object.keys(SORTS) as Sort[]).map((value) => ({
+  value,
+  label: SORTS[value],
+}));
 
 export const PRICE_BANDS = {
   "under-1500": { label: "Under ₹1,500", min: 0, max: 1499 },

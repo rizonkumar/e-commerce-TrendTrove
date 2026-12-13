@@ -71,7 +71,7 @@ export const Dialog = ({
       {!bare && (
         <header className="flex h-16 shrink-0 items-center justify-between border-b border-rule pr-3 pl-5">
           <h2 className="display text-sm">{title}</h2>
-          <IconButton icon={Cancel01Icon} label="Close" onClick={onClose} />
+          <IconButton icon={Cancel01Icon} label="Close" tooltip={false} onClick={onClose} />
         </header>
       )}
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">{open && children}</div>

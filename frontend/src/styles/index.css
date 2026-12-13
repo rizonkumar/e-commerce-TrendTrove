@@ -197,6 +197,13 @@
   }
 }
 
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
 @keyframes rise {
   from {
     opacity: 0;

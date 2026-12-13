@@ -3,6 +3,7 @@ import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { ProductGrid, ProductGridSkeleton } from "@/components/product/ProductGrid";
 import { Button } from "@/components/ui/Button";
+import { Select } from "@/components/ui/Select";
 import { Dialog } from "@/components/ui/Dialog";
 import { Icon } from "@/components/ui/Icon";
 import { ErrorState, StatePanel } from "@/components/ui/StatePanel";
@@ -12,9 +13,8 @@ import {
   facetCounts,
   countActiveFilters,
   PRICE_BANDS,
-  SORTS,
+  SORT_OPTIONS,
   type Filters,
-  type Sort,
 } from "@/features/catalog/filters";
 import { useCatalogue } from "@/features/catalog/queries";
 import { useFilters } from "@/features/catalog/use-filters";
@@ -128,23 +128,16 @@ const CollectionPage = () => {
                 <Icon icon={FilterHorizontalIcon} size={16} />
                 Filters{active ? ` (${active})` : ""}
               </Button>
-              <label className="relative inline-flex items-center">
-                <span className="sr-only">Sort by</span>
-                <select
-                  value={filters.sort}
-                  onChange={(event) => update({ sort: event.target.value as Sort })}
-                  className="h-9 appearance-none rounded-xs border border-rule bg-paper pr-8 pl-3 text-sm transition-colors hover:border-ink focus-visible:border-ink"
-                >
-                  {(Object.keys(SORTS) as Sort[]).map((sort) => (
-                    <option key={sort} value={sort}>
-                      {SORTS[sort]}
-                    </option>
-                  ))}
-                </select>
-                <span aria-hidden className="pointer-events-none absolute right-3 text-xs">
-                  ↓
-                </span>
-              </label>
+              <Select
+                label="Sort by"
+                hideLabel
+                size="sm"
+                align="end"
+                value={filters.sort}
+                options={SORT_OPTIONS}
+                onChange={(sort) => update({ sort })}
+                className="w-48"
+              />
             </div>
           </div>
 
