@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .ink { fill: #1d1b18 } .mark { fill: #d6332a }
+    @media (prefers-color-scheme: dark) { .ink { fill: #efede9 } .mark { fill: #e8574b } }
+  </style>
+  <path class="ink" d="M4 6h24v4.5h-9.6V27h-4.8V10.5H4z"/>
+  <rect class="mark" x="22" y="21" width="5" height="5"/>
+</svg>
