@@ -16,7 +16,6 @@ const List = ({ token }) => {
         headers: { Authorization: `Bearer ${token}` },
       });
       setProducts(response.data.products);
-      toast.success(response.data.message);
     } catch (error) {
       console.error("Error fetching products:", error);
       toast.error("Failed to load products");
@@ -35,7 +34,7 @@ const List = ({ token }) => {
         const response = await axios.delete(
           `${backendUrl}/api/product/remove`,
           {
-            headers: { token },
+            headers: { Authorization: `Bearer ${token}` },
             data: { id },
           },
         );
@@ -81,13 +80,12 @@ const List = ({ token }) => {
         formData,
         {
           headers: {
-            token,
+            Authorization: `Bearer ${token}`,
             "Content-Type": "multipart/form-data",
           },
         },
       );
 
-      console.log(response.data);
       if (response.data.success) {
         setProducts(
           products.map((p) =>

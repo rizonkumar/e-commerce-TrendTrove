@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import axios from "axios";
 import NavBar from "./components/NavBar";
 import SideBar from "./components/SideBar";
 import { Routes, Route } from "react-router-dom";
@@ -18,6 +19,16 @@ const App = () => {
   useEffect(() => {
     localStorage.setItem("token", token);
   }, [token]);
+
+  // An expired or revoked admin token signs the panel out instead of failing every request.
+  useEffect(() => {
+    const id = axios.interceptors.response.use(undefined, (error) => {
+      if (error.response?.status === 401 || error.response?.status === 403)
+        setToken("");
+      return Promise.reject(error);
+    });
+    return () => axios.interceptors.response.eject(id);
+  }, []);
 
   const toggleSidebar = () => {
     setIsSidebarOpen(!isSidebarOpen);

@@ -16,6 +16,51 @@ import {
   FaSort,
 } from "react-icons/fa";
 
+// Mirrors ORDER_STATUSES in backend/src/models/order.model.js
+const ORDER_STATUSES = [
+  "Order Placed",
+  "Processing",
+  "Shipped",
+  "Out for Delivery",
+  "Delivered",
+  "Cancelled",
+];
+
+const STATUS_STYLES = {
+  Delivered: "bg-green-200 text-green-800",
+  "Out for Delivery": "bg-teal-200 text-teal-800",
+  Shipped: "bg-blue-200 text-blue-800",
+  Processing: "bg-yellow-200 text-yellow-800",
+  "Order Placed": "bg-gray-200 text-gray-800",
+  Cancelled: "bg-red-200 text-red-800",
+};
+
+// Orders placed before v2 store a { productId: { size: qty } } map and
+// streetAddress/contactNumber; newer ones store item snapshots.
+const itemCount = (items = []) =>
+  items.reduce((total, item) => {
+    if (typeof item.quantity === "number") return total + item.quantity;
+    return (
+      total +
+      Object.values(item).reduce(
+        (sum, sizes) =>
+          sum +
+          Object.values(sizes ?? {}).reduce(
+            (inner, qty) => inner + Number(qty || 0),
+            0,
+          ),
+        0,
+      )
+    );
+  }, 0);
+
+const customerName = (order) =>
+  order.user?.name ||
+  [order.address?.firstName, order.address?.lastName]
+    .filter(Boolean)
+    .join(" ") ||
+  "Guest";
+
 const Order = ({ token }) => {
   const [orders, setOrders] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -45,6 +90,10 @@ const Order = ({ token }) => {
   };
 
   const handleStatusUpdate = async (orderId) => {
+    if (!newStatus) {
+      toast.info("Pick a status first");
+      return;
+    }
     try {
       const response = await axios.put(
         `${backendUrl}/api/order/updateStatus`,
@@ -52,9 +101,12 @@ const Order = ({ token }) => {
         { headers: { Authorization: `Bearer ${token}` } },
       );
       if (response.data.success) {
-        setOrders(
-          orders.map((order) =>
-            order._id === orderId ? { ...order, status: newStatus } : order,
+        const updated = response.data.order;
+        setOrders((current) =>
+          current.map((order) =>
+            order._id === orderId
+              ? { ...order, ...updated, user: order.user }
+              : order,
           ),
         );
         setEditingOrderId(null);
@@ -62,8 +114,9 @@ const Order = ({ token }) => {
         toast.success("Order status updated successfully");
       }
     } catch (error) {
-      console.error("Error updating order status:", error);
-      toast.error("Failed to update order status");
+      toast.error(
+        error.response?.data?.message || "Failed to update order status",
+      );
     }
   };
 
@@ -71,7 +124,7 @@ const Order = ({ token }) => {
     .filter(
       (order) =>
         order._id.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        order.userId.name.toLowerCase().includes(searchTerm.toLowerCase()),
+        customerName(order).toLowerCase().includes(searchTerm.toLowerCase()),
     )
     .sort((a, b) => {
       if (sortBy === "date") {
@@ -150,7 +203,7 @@ const Order = ({ token }) => {
             <div className="p-4">
               <div className="mb-2 flex items-center">
                 <FaUser className="mr-2 text-green-600" />
-                <span>{order.userId.name || "N/A"}</span>
+                <span>{customerName(order)}</span>
               </div>
               <div className="mb-2 flex items-center">
                 <FaRupeeSign className="mr-2 text-yellow-600" />
@@ -158,13 +211,14 @@ const Order = ({ token }) => {
               </div>
               <div className="mb-2 flex items-center">
                 <FaBox className="mr-2 text-blue-600" />
-                <span>{order.items.length} item(s)</span>
+                <span>{itemCount(order.items)} item(s)</span>
               </div>
               <div className="mb-2 flex items-start">
                 <FaMapMarkerAlt className="mr-2 mt-1 text-red-600" />
                 <span className="text-sm">
-                  {order.address.streetAddress}, {order.address.city},{" "}
-                  {order.address.state} - {order.address.zipcode}
+                  {order.address.street ?? order.address.streetAddress},{" "}
+                  {order.address.city}, {order.address.state} -{" "}
+                  {order.address.zipcode}
                 </span>
               </div>
               <div className="mb-4 flex items-center justify-between">
@@ -179,21 +233,16 @@ const Order = ({ token }) => {
                     className="w-full rounded border px-2 py-1 focus:border-indigo-500 focus:outline-none"
                   >
                     <option value="">Select Status</option>
-                    <option value="Processing">Processing</option>
-                    <option value="Shipped">Shipped</option>
-                    <option value="Delivered">Delivered</option>
-                    <option value="Cancelled">Cancelled</option>
+                    {ORDER_STATUSES.map((status) => (
+                      <option key={status} value={status}>
+                        {status}
+                      </option>
+                    ))}
                   </select>
                 ) : (
                   <span
                     className={`rounded-full px-2 py-1 text-xs font-semibold ${
-                      order.status === "Delivered"
-                        ? "bg-green-200 text-green-800"
-                        : order.status === "Shipped"
-                          ? "bg-blue-200 text-blue-800"
-                          : order.status === "Processing"
-                            ? "bg-yellow-200 text-yellow-800"
-                            : "bg-red-200 text-red-800"
+                      STATUS_STYLES[order.status] ?? "bg-gray-200 text-gray-800"
                     }`}
                   >
                     {order.status}
